@@ -1,0 +1,62 @@
+{
+  "publisher": "freddyhcode",
+  "author": {
+    "name": "Freddy"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/freddyhcode/dart-contract-impl-generator"
+  },
+  "name": "dart-contract-impl-generator",
+  "displayName": "Dart Contract & Implementation Generator",
+  "description": "Genera contrato e implementación en Dart.",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.125.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "activationEvents": [],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "dart-contract-impl-generator.createContract",
+        "title": "Create Contract & Implementation"
+      }
+    ],
+    "menus": {
+      "explorer/context": [
+        {
+          "command": "dart-contract-impl-generator.createContract",
+          "when": "explorerResourceIsFolder",
+          "group": "flutter"
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "pretest": "npm run compile && npm run lint",
+    "lint": "eslint src",
+    "test": "vscode-test"
+  },
+  "devDependencies": {
+    "@types/mocha": "^10.0.10",
+    "@types/node": "24.x",
+    "@types/vscode": "^1.125.0",
+    "@vscode/test-cli": "^0.0.15",
+    "@vscode/test-electron": "^3.0.0",
+    "@vscode/vsce": "^3.9.2",
+    "eslint": "^10.5.0",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.61.1"
+  },
+  "overrides": {
+    "diff": "^8.0.4",
+    "serialize-javascript": "^7.0.6"
+  }
+}
