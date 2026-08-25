@@ -15,5 +15,5 @@ npx vsce package
 This generates a file similar to:
 
 ```text
-riverpod-module-generator-0.1.0.vsix
+dart-contract-impl-generator-0.1.0.vsix
 ```
